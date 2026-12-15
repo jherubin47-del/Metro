@@ -1,12 +1,12 @@
 {
- "version": "1.18.5",
- "notes": "1.18.5: the newest card data (The Flame Keepers' code SFA is understood), card pictures packed so every computer shows them, a 'Use the game's cards' button in the Collection, Single Player cutscene layers for the new card art.",
+ "version": "1.18.6",
+ "notes": "1.18.6: generic costs use Commons mana first, then the factions your hand needs least; when it matters you choose which mana pays (Settings: 'Let me choose which mana pays').",
  "page": "https://github.com/jherubin47-del/Metro/releases/latest",
  "base": "1.18",
  "patch": {
-  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.5/patch.pck",
-  "sha256": "ef5dbe82675266ec048763f7d87711de77d63c4611cba16b5e5c06b05064ddd0",
-  "size": 66291484
+  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.6/patch.pck",
+  "sha256": "10847d57c1371545ea055c62af06e441c2880ffa4ad7fefc94419c662fa2a6f3",
+  "size": 66310628
  },
  "full": {
   "url": "https://github.com/jherubin47-del/Metro/releases/latest",
