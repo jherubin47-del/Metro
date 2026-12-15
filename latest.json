@@ -1,12 +1,12 @@
 {
- "version": "1.18.7",
- "notes": "1.18.7: one button on the Home Screen checks for updates and installs them (the newest cards too). New Flame Keepers cards: Spitfire and Flame-eater.",
+ "version": "1.18.8",
+ "notes": "1.18.8: Single Player fixes - Space skips cutscenes reliably (it no longer presses the button behind them), March here always takes the click, and the leader/Polis are never doubled.",
  "page": "https://github.com/jherubin47-del/Metro/releases/latest",
  "base": "1.18",
  "patch": {
-  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.7/patch.pck",
-  "sha256": "753a81db560121a8cacbaf22cd2d50183de98ed058580ac61ddb8c6cd70ebb88",
-  "size": 66387128
+  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.8/patch.pck",
+  "sha256": "aa27e4b2d962d4025c74e08e8964a66a626471d2f1332aa7b8f5bd18edb06fc0",
+  "size": 66418404
  },
  "full": {
   "url": "https://github.com/jherubin47-del/Metro/releases/latest",
