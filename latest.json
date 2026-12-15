@@ -1,0 +1,15 @@
+{
+ "version": "1.18.4",
+ "notes": "1.18.4: balance update - new Explosive keyword; Sacred Flame, The College of Elay, Flaming Standardbearer and Simian Shadow Council redesigned; Slayer's Guildhall, The Terrarium and Brannoc adjusted. Updates now come from the Metro repository.",
+ "page": "https://github.com/jherubin47-del/Metro/releases/latest",
+ "base": "1.18",
+ "patch": {
+  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.4/patch.pck",
+  "sha256": "605cdd0f063702377813c0d437a942a2c795e156e78feb0895d20948c4e4919b",
+  "size": 11587360
+ },
+ "full": {
+  "url": "https://github.com/jherubin47-del/Metro/releases/latest",
+  "size": 0
+ }
+}
