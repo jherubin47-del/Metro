@@ -1,12 +1,12 @@
 {
- "version": "1.18.6",
- "notes": "1.18.6: generic costs use Commons mana first, then the factions your hand needs least; when it matters you choose which mana pays (Settings: 'Let me choose which mana pays').",
+ "version": "1.18.7",
+ "notes": "1.18.7: one button on the Home Screen checks for updates and installs them (the newest cards too). New Flame Keepers cards: Spitfire and Flame-eater.",
  "page": "https://github.com/jherubin47-del/Metro/releases/latest",
  "base": "1.18",
  "patch": {
-  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.6/patch.pck",
-  "sha256": "10847d57c1371545ea055c62af06e441c2880ffa4ad7fefc94419c662fa2a6f3",
-  "size": 66310628
+  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.7/patch.pck",
+  "sha256": "753a81db560121a8cacbaf22cd2d50183de98ed058580ac61ddb8c6cd70ebb88",
+  "size": 66387128
  },
  "full": {
   "url": "https://github.com/jherubin47-del/Metro/releases/latest",
