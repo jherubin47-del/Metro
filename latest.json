@@ -1,12 +1,12 @@
 {
- "version": "1.18.10",
- "notes": "1.18.10: updating fixed - a full download knows its own version (no false 'update available'), an older update is never loaded over a newer copy, and an update no longer replaces the file the game is using (the Windows crash).",
+ "version": "1.18.11",
+ "notes": "1.18.11: updating fixed - the Home Screen bar and update button work on every copy, a full download knows its own version, an older update is never loaded over a newer copy, and an update never replaces the file the game is using (the Windows crash). The Flame Keepers filter finds its cards whatever the faction is called in the card data.",
  "page": "https://github.com/jherubin47-del/Metro/releases/latest",
  "base": "1.18",
  "patch": {
-  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.10/patch.pck",
-  "sha256": "38917b67bb39c70d844b994aa5edf9a2e35fa425449806c6dd168e134c0aec1b",
-  "size": 66420652
+  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.11/patch.pck",
+  "sha256": "3db671cb561cbed65596ba9c66f137caecb720175b46a10fed93357b21e545ee",
+  "size": 66423576
  },
  "full": {
   "url": "https://github.com/jherubin47-del/Metro/releases/latest",
