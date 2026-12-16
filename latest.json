@@ -1,12 +1,12 @@
 {
- "version": "1.18.14",
- "notes": "Single Player's Cat and Guard tokens now have pictures.",
+ "version": "1.18.15",
+ "notes": "New: Single Player with a friend (2 vs 2). Walk a run together online and fight every battle side by side.",
  "page": "https://github.com/jherubin47-del/Metro/releases/latest",
  "base": "1.18",
  "patch": {
-  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.14/patch.pck",
-  "sha256": "68deded76ef99a4e2f03f20c75e6217b226d80e78fc2c8d54d4da2e26ff213bc",
-  "size": 66513968
+  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.15/patch.pck",
+  "sha256": "c65e2c35b6f65708c7bb57a17dadc1fda01d7d7b8332be0ac1ea3ac76ae42cfb",
+  "size": 66538772
  },
  "full": {
   "url": "https://github.com/jherubin47-del/Metro/releases/latest",
