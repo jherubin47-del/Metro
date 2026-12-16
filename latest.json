@@ -1,12 +1,12 @@
 {
- "version": "1.18.12",
- "notes": "1.18.12: triggers and abilities choose their targets on the stack (answer them: e.g. Swift Escape a creature the Kraken targets); combat damage kills before its triggers resolve; card changes (Martyr's Monument, Simian Shadow Council, Zanibor, Spitting Camel, Sporefall, the Flame Keepers' Polises, Swift Escape, Silgore, Keeper of Lost Lore); Mycelium shows the card it found.",
+ "version": "1.18.13",
+ "notes": "1.18.13: 'Choose one' actions - Burn the Evidence now lets you choose: ignite a creature and it loses all abilities, or double the ignition counters on a creature.",
  "page": "https://github.com/jherubin47-del/Metro/releases/latest",
  "base": "1.18",
  "patch": {
-  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.12/patch.pck",
-  "sha256": "fcf6770a1da56eaec20c35d3b50d95d977ccc191a5cef9eaab9dca39537f9ece",
-  "size": 66456356
+  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.13/patch.pck",
+  "sha256": "4b4fa147816c1fb559c1b3c91c890bdf61e619996aa436e954167fbc85e2e63d",
+  "size": 66466324
  },
  "full": {
   "url": "https://github.com/jherubin47-del/Metro/releases/latest",
