@@ -1,12 +1,12 @@
 {
- "version": "1.18.8",
- "notes": "1.18.8: Single Player fixes - Space skips cutscenes reliably (it no longer presses the button behind them), March here always takes the click, and the leader/Polis are never doubled.",
+ "version": "1.18.9",
+ "notes": "1.18.9: deck builder - 'Only these' shows only cards wholly of the boroughs you chose (no cards shared with another faction).",
  "page": "https://github.com/jherubin47-del/Metro/releases/latest",
  "base": "1.18",
  "patch": {
-  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.8/patch.pck",
-  "sha256": "aa27e4b2d962d4025c74e08e8964a66a626471d2f1332aa7b8f5bd18edb06fc0",
-  "size": 66418404
+  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.9/patch.pck",
+  "sha256": "ff12e5e5c5e1ded332ca5cf9e2f831a85e89015302435b432acb525deac8c06b",
+  "size": 66419204
  },
  "full": {
   "url": "https://github.com/jherubin47-del/Metro/releases/latest",
