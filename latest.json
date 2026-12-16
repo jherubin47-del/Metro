@@ -1,12 +1,12 @@
 {
- "version": "1.18.9",
- "notes": "1.18.9: deck builder - 'Only these' shows only cards wholly of the boroughs you chose (no cards shared with another faction).",
+ "version": "1.18.10",
+ "notes": "1.18.10: updating fixed - a full download knows its own version (no false 'update available'), an older update is never loaded over a newer copy, and an update no longer replaces the file the game is using (the Windows crash).",
  "page": "https://github.com/jherubin47-del/Metro/releases/latest",
  "base": "1.18",
  "patch": {
-  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.9/patch.pck",
-  "sha256": "ff12e5e5c5e1ded332ca5cf9e2f831a85e89015302435b432acb525deac8c06b",
-  "size": 66419204
+  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.10/patch.pck",
+  "sha256": "38917b67bb39c70d844b994aa5edf9a2e35fa425449806c6dd168e134c0aec1b",
+  "size": 66420652
  },
  "full": {
   "url": "https://github.com/jherubin47-del/Metro/releases/latest",
