@@ -1,12 +1,12 @@
 {
- "version": "1.18.11",
- "notes": "1.18.11: updating fixed - the Home Screen bar and update button work on every copy, a full download knows its own version, an older update is never loaded over a newer copy, and an update never replaces the file the game is using (the Windows crash). The Flame Keepers filter finds its cards whatever the faction is called in the card data.",
+ "version": "1.18.12",
+ "notes": "1.18.12: triggers and abilities choose their targets on the stack (answer them: e.g. Swift Escape a creature the Kraken targets); combat damage kills before its triggers resolve; card changes (Martyr's Monument, Simian Shadow Council, Zanibor, Spitting Camel, Sporefall, the Flame Keepers' Polises, Swift Escape, Silgore, Keeper of Lost Lore); Mycelium shows the card it found.",
  "page": "https://github.com/jherubin47-del/Metro/releases/latest",
  "base": "1.18",
  "patch": {
-  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.11/patch.pck",
-  "sha256": "3db671cb561cbed65596ba9c66f137caecb720175b46a10fed93357b21e545ee",
-  "size": 66423576
+  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.12/patch.pck",
+  "sha256": "fcf6770a1da56eaec20c35d3b50d95d977ccc191a5cef9eaab9dca39537f9ece",
+  "size": 66456356
  },
  "full": {
   "url": "https://github.com/jherubin47-del/Metro/releases/latest",
