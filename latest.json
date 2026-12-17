@@ -1,12 +1,12 @@
 {
- "version": "1.18.17",
- "notes": "Fix: wins with a leader now always count toward its avatars, even when you played the leader. Wins missed before are restored from your match history.",
+ "version": "1.18.18",
+ "notes": "Burn the Evidence (and any Choose one card) no longer offers an effect that would do nothing, such as doubling ignition counters when no creature has any.",
  "page": "https://github.com/jherubin47-del/Metro/releases/latest",
  "base": "1.18",
  "patch": {
-  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.17/patch.pck",
-  "sha256": "474b99b696bfffb4c9975e5dca032c809e38a70a7b78aebc337a841afbc0f725",
-  "size": 66574160
+  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.18/patch.pck",
+  "sha256": "6b9db8513c5e05db346870e285dfd79163dc52826daf79da8676dfd778a41c19",
+  "size": 66575040
  },
  "full": {
   "url": "https://github.com/jherubin47-del/Metro/releases/latest",
