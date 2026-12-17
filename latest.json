@@ -1,12 +1,12 @@
 {
- "version": "1.18.16",
- "notes": "New: premium leaders. Each leader now has an extremely rare animated version that comes to life inside the card.",
+ "version": "1.18.17",
+ "notes": "Fix: wins with a leader now always count toward its avatars, even when you played the leader. Wins missed before are restored from your match history.",
  "page": "https://github.com/jherubin47-del/Metro/releases/latest",
  "base": "1.18",
  "patch": {
-  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.16/patch.pck",
-  "sha256": "d68b4db1220d19e4604d5600130d7d4531e57558ff306785fa789f8dcce29519",
-  "size": 66573472
+  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.17/patch.pck",
+  "sha256": "474b99b696bfffb4c9975e5dca032c809e38a70a7b78aebc337a841afbc0f725",
+  "size": 66574160
  },
  "full": {
   "url": "https://github.com/jherubin47-del/Metro/releases/latest",
