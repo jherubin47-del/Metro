@@ -1,12 +1,12 @@
 {
- "version": "1.18.15",
- "notes": "New: Single Player with a friend (2 vs 2). Walk a run together online and fight every battle side by side.",
+ "version": "1.18.16",
+ "notes": "New: premium leaders. Each leader now has an extremely rare animated version that comes to life inside the card.",
  "page": "https://github.com/jherubin47-del/Metro/releases/latest",
  "base": "1.18",
  "patch": {
-  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.15/patch.pck",
-  "sha256": "c65e2c35b6f65708c7bb57a17dadc1fda01d7d7b8332be0ac1ea3ac76ae42cfb",
-  "size": 66538772
+  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.16/patch.pck",
+  "sha256": "d68b4db1220d19e4604d5600130d7d4531e57558ff306785fa789f8dcce29519",
+  "size": 66573472
  },
  "full": {
   "url": "https://github.com/jherubin47-del/Metro/releases/latest",
