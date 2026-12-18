@@ -1,12 +1,12 @@
 {
- "version": "1.18.18",
- "notes": "Burn the Evidence (and any Choose one card) no longer offers an effect that would do nothing, such as doubling ignition counters when no creature has any.",
+ "version": "1.18.19",
+ "notes": "Settings now has a place to redeem codes.",
  "page": "https://github.com/jherubin47-del/Metro/releases/latest",
  "base": "1.18",
  "patch": {
-  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.18/patch.pck",
-  "sha256": "6b9db8513c5e05db346870e285dfd79163dc52826daf79da8676dfd778a41c19",
-  "size": 66575040
+  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.19/patch.pck",
+  "sha256": "ab32723a3407af0e1fbf744bc95820c973187378bcb09bec0e8431d191464cce",
+  "size": 66576960
  },
  "full": {
   "url": "https://github.com/jherubin47-del/Metro/releases/latest",
