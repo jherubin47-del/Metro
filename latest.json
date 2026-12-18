@@ -1,12 +1,12 @@
 {
- "version": "1.18.20",
- "notes": "Players on the same version with different card data can now send the newer cards across in the online lobby.",
+ "version": "1.18.21",
+ "notes": "Ignition: at the start of each player's turn, their own ignited creatures gain an ignition counter (for every player, not only Flame Keepers).",
  "page": "https://github.com/jherubin47-del/Metro/releases/latest",
  "base": "1.18",
  "patch": {
-  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.20/patch.pck",
-  "sha256": "1e626490eb2669fff4c2013471a541d7342a8ef3456d22aaddc7b0750390ffda",
-  "size": 66588740
+  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.21/patch.pck",
+  "sha256": "a5bc568338c8dcc2f8caeefc74d167085814e68b8fa81b1f95b6bb0716e0c107",
+  "size": 66595556
  },
  "full": {
   "url": "https://github.com/jherubin47-del/Metro/releases/latest",
