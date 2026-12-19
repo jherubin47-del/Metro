@@ -1,12 +1,12 @@
 {
- "version": "1.18.21",
- "notes": "Ignition: at the start of each player's turn, their own ignited creatures gain an ignition counter (for every player, not only Flame Keepers).",
+ "version": "1.18.22",
+ "notes": "Mana orbs now carry each faction's symbol, so similar colours are easy to tell apart.",
  "page": "https://github.com/jherubin47-del/Metro/releases/latest",
  "base": "1.18",
  "patch": {
-  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.21/patch.pck",
-  "sha256": "a5bc568338c8dcc2f8caeefc74d167085814e68b8fa81b1f95b6bb0716e0c107",
-  "size": 66595556
+  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.22/patch.pck",
+  "sha256": "447fe519b57f2fb315b60b8dcde13ad03bc725a693f0b41c1b64f698a9ae219f",
+  "size": 66673088
  },
  "full": {
   "url": "https://github.com/jherubin47-del/Metro/releases/latest",
