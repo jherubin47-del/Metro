@@ -1,12 +1,12 @@
 {
- "version": "1.18.22",
- "notes": "Mana orbs now carry each faction's symbol, so similar colours are easy to tell apart.",
+ "version": "1.18.23",
+ "notes": "The leaders and Polises you don't choose now go into your deck. A drawn Polis can be played to replace yours.",
  "page": "https://github.com/jherubin47-del/Metro/releases/latest",
  "base": "1.18",
  "patch": {
-  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.22/patch.pck",
-  "sha256": "447fe519b57f2fb315b60b8dcde13ad03bc725a693f0b41c1b64f698a9ae219f",
-  "size": 66673088
+  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.23/patch.pck",
+  "sha256": "5a814fc934d91d8bbea325b8de8d37941ac37ca5040c2a52536bd62aa16b40ea",
+  "size": 66706096
  },
  "full": {
   "url": "https://github.com/jherubin47-del/Metro/releases/latest",
