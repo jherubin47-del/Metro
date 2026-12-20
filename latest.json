@@ -1,12 +1,12 @@
 {
- "version": "1.18.25",
- "notes": "Draft at the table: going back to change your drafted deck keeps your cards, and the host can start the game afterwards.",
+ "version": "1.18.26",
+ "notes": "Smoother, fuller music: the Juno synths now have detuned voices spread across the stereo field, a gentler filter and chorus, and the warm supersaw pads back underneath.",
  "page": "https://github.com/jherubin47-del/Metro/releases/latest",
  "base": "1.18",
  "patch": {
-  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.25/patch.pck",
-  "sha256": "574f5ea2372e779ac3bb940504a1e836f34b21577fdf2d0c51bc7eef3cd3c91f",
-  "size": 91724148
+  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.26/patch.pck",
+  "sha256": "9b957573343085ace851d6a32df9c2ae8a7c33b19e7e21eb2a7c7baa2eb79290",
+  "size": 91879204
  },
  "full": {
   "url": "https://github.com/jherubin47-del/Metro/releases/latest",
