@@ -1,12 +1,12 @@
 {
- "version": "1.18.23",
- "notes": "The leaders and Polises you don't choose now go into your deck. A drawn Polis can be played to replace yours.",
+ "version": "1.18.24",
+ "notes": "New music: every faction's theme is longer, with a new bridge and a lush Juno-style synth lead and pads, and each faction sounds more like itself (the Mire darker and slower, the Archive a waltz, the Flame Keepers faster and hotter, and more). Three new synth interludes join the jazz between themes.",
  "page": "https://github.com/jherubin47-del/Metro/releases/latest",
  "base": "1.18",
  "patch": {
-  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.23/patch.pck",
-  "sha256": "5a814fc934d91d8bbea325b8de8d37941ac37ca5040c2a52536bd62aa16b40ea",
-  "size": 66706096
+  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.24/patch.pck",
+  "sha256": "ae075aca8b47efca99ea252c8f60486a100e941d54b063f69236c2acbe34ff12",
+  "size": 91724148
  },
  "full": {
   "url": "https://github.com/jherubin47-del/Metro/releases/latest",
