@@ -1,11 +1,11 @@
 {
- "version": "1.18.24",
- "notes": "New music: every faction's theme is longer, with a new bridge and a lush Juno-style synth lead and pads, and each faction sounds more like itself (the Mire darker and slower, the Archive a waltz, the Flame Keepers faster and hotter, and more). Three new synth interludes join the jazz between themes.",
+ "version": "1.18.25",
+ "notes": "Draft at the table: going back to change your drafted deck keeps your cards, and the host can start the game afterwards.",
  "page": "https://github.com/jherubin47-del/Metro/releases/latest",
  "base": "1.18",
  "patch": {
-  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.24/patch.pck",
-  "sha256": "ae075aca8b47efca99ea252c8f60486a100e941d54b063f69236c2acbe34ff12",
+  "url": "https://raw.githubusercontent.com/jherubin47-del/Metro/main/patches/1.18.25/patch.pck",
+  "sha256": "574f5ea2372e779ac3bb940504a1e836f34b21577fdf2d0c51bc7eef3cd3c91f",
   "size": 91724148
  },
  "full": {
